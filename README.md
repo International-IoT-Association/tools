@@ -20,23 +20,9 @@ scoop bucket add heimlink https://github.com/International-IoT-Association/tools
 
 ## 工具目录
 
-| 工具 | 用途 | 支持平台 | 使用说明 |
+| 工具 | 用途 | 分发方式 | 使用说明 |
 |---|---|---|---|
-| hldb | HeimLink App 与串口日志、已配对设备控制 | macOS ARM64/x64、Linux ARM64/x64、Windows x64 | [安装与使用](docs/hldb.md) |
-
-安装 hldb：
-
-```bash
-# macOS / Linux
-brew install heimlink/tools/hldb
-```
-
-```powershell
-# Windows
-scoop install heimlink/hldb
-```
-
-升级使用 `brew upgrade hldb` 或 `scoop update hldb`。
+| hldb | HeimLink App 与串口日志、已配对设备控制 | 随 Loom 提供 | [迁移到 Loom 插件](docs/hldb.md) |
 
 ## 维护规则
 
